@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* CSS Flexbox Base (Pai) */
+        .container {
+            background-color: black;
+            flex-direction: row;
+            display: flex;
+            border-radius: 20%;
+        
+        }
+        .div1 {
+            flex: 1;
+            background-color: blue;
+            text-align: center;
+            margin: 10px;
+        }
+        
+        .div2 {
+            flex: 1;
+            background-color: rgb(10, 219, 247);
+            text-align: center;
+            margin: 10px;
+        }
+        .div3 {
+            flex: 1;
+            background-color: red;
+            text-align: center;
+            margin: 10px;
+        }
+        .div4 {
+            flex: 1;
+            background-color: rgb(149, 127, 228);
+            text-align: center;
+            margin: 10px;
+        }
+    
+
+    </style>
+</head>
+<body>
+    <!-- Container Pai -->
+    <div class="container">
+    <div class="div1">1</div>
+    <div class="div2">2</div>
+    <div class="div3">3</div>
+    <div class="div4">4</div>
+
+</div>
+<header>
+    <h1 class="center"> Site Teste - Flexbox</h1>
+    <div class ="centerimg">
+                <img src="Macaco.jpg" alt="Macaco" class="center">
+    </div>
+    <div class="container2">
+    <div class="center2">
+        <h1>Curiosidade</h1>
+        <p>Os macacos são animais altamente inteligentes e sociais, a ponto de pedir seu próprio milkshake.</p>
+    </div>
+
+    <div class="center3">
+        <h1>Sobre</h1>
+        <p>O macaco da foto, é o Macaco Shelby, irmão dos gangster's Arthur Shelby e Thomas Shelby.</p>
+    </div>
+</div>
+    </div>
+    </div>
+</header>
+</body>
+</html>
